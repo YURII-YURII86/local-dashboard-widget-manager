@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+dist/
+build/
+.coverage
+.pytest_cache/
+.DS_Store
+.ai_context/
+AGENTS.md
+CLAUDE.md

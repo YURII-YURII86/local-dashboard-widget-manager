@@ -1,0 +1,9 @@
+{
+  "kind": "weather-card",
+  "id": "weather",
+  "title": "Weather",
+  "enabled": true,
+  "conditionPath": "data.weather.condition",
+  "tempPath": "data.weather.temp",
+  "location": "Local"
+}

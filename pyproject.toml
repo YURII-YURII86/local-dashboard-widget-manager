@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-dashboard-widget-manager"
+version = "0.1.0"
+description = "Widget registry and browser studio for local Linux kiosk dashboards"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "YURII-YURII86"}]
+keywords = ["kiosk", "dashboard", "widgets", "linux", "local-first"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+ldwm = "local_dashboard_widget_manager.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

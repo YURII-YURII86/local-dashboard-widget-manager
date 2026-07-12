@@ -1,0 +1,8 @@
+{
+  "kind": "alert-banner",
+  "id": "top-alert",
+  "title": "Alert",
+  "enabled": true,
+  "messagePath": "data.alert.message",
+  "severityPath": "data.alert.level"
+}

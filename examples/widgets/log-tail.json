@@ -1,0 +1,8 @@
+{
+  "kind": "log-tail",
+  "id": "logs",
+  "title": "Recent logs",
+  "enabled": false,
+  "linesPath": "data.logs.lines",
+  "limit": 10
+}

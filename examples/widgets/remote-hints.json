@@ -1,0 +1,7 @@
+{
+  "kind": "remote-hints",
+  "id": "remote-hints",
+  "title": "Remote hints",
+  "enabled": true,
+  "layout": "compact"
+}

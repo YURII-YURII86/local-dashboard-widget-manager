@@ -1,0 +1,8 @@
+{
+  "kind": "qr-card",
+  "id": "qr",
+  "title": "Wi-Fi QR",
+  "enabled": true,
+  "payload": "https://example.local",
+  "caption": "Open dashboard"
+}

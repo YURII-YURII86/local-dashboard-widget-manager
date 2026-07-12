@@ -1,0 +1,7 @@
+{
+  "kind": "markdown-card",
+  "id": "note",
+  "title": "Note",
+  "enabled": true,
+  "text": "## Local dashboard\nEverything is running."
+}

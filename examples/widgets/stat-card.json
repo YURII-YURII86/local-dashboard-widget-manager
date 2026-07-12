@@ -1,0 +1,8 @@
+{
+  "kind": "stat-card",
+  "id": "cpu-load",
+  "title": "CPU load",
+  "enabled": true,
+  "valuePath": "data.system.cpu",
+  "unit": "%"
+}

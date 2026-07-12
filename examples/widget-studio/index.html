@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Dashboard Widget Manager Studio</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <main class="shell" aria-label="Widget manager studio">
+    <header class="hero">
+      <p class="eyebrow">Local Dashboard Widget Manager</p>
+      <h1>Widget Studio</h1>
+      <p class="lede">Create, preview, validate, and export widget transactions for a local Linux kiosk dashboard.</p>
+      <div class="stats" id="stats"></div>
+    </header>
+    <section class="workspace">
+      <aside class="panel sidebar">
+        <div class="toolbar">
+          <label>Search<input id="search" type="search" placeholder="chart, status, media..."></label>
+          <label>Category<select id="category"><option value="all">All categories</option></select></label>
+        </div>
+        <div id="type-list" class="type-list"></div>
+      </aside>
+      <section class="panel editor">
+        <div class="editor-head"><div><p class="eyebrow" id="selected-kind">Select type</p><h2 id="selected-title">Widget editor</h2><p id="selected-description" class="muted">Choose a widget type from the left.</p></div><span id="risk-badge" class="risk-badge">safe by default</span></div>
+        <form id="form" class="form"></form>
+        <div class="actions"><button type="button" id="validate">Validate</button><button type="button" id="export-widget">Export widget JSON</button><button type="button" id="export-transaction">Export glce transaction</button></div>
+      </section>
+      <section class="panel preview-panel"><p class="eyebrow">Live preview</p><div id="preview" class="preview-card"></div><p class="eyebrow output-label">Output</p><pre id="output">{}</pre></section>
+    </section>
+    <section class="panel safety"><p class="eyebrow">Safe save model</p><h2>Studio does not write files directly</h2><p>It exports a JSON transaction. <code>guarded-local-config-editor</code> must validate profile rules and config schema before saving to disk.</p><pre id="safe-save"></pre></section>
+  </main>
+  <script src="studio-data.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>

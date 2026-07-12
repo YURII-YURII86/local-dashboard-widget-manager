@@ -1,0 +1,8 @@
+{
+  "kind": "clock",
+  "id": "clock",
+  "title": "Clock",
+  "enabled": true,
+  "format": "HH:mm",
+  "timezone": "local"
+}

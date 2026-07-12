@@ -1,0 +1,12 @@
+{
+  "kind": "table",
+  "id": "service-table",
+  "title": "Services",
+  "enabled": true,
+  "rowsPath": "data.services",
+  "columns": [
+    "name",
+    "state",
+    "uptime"
+  ]
+}

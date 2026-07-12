@@ -1,0 +1,10 @@
+{
+  "kind": "gauge",
+  "id": "temp-gauge",
+  "title": "Temperature",
+  "enabled": true,
+  "valuePath": "data.system.temp",
+  "min": 0,
+  "max": 100,
+  "unit": "°C"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "line-chart",
+  "id": "traffic-line",
+  "title": "Network traffic",
+  "enabled": true,
+  "seriesPath": "data.network.traffic"
+}

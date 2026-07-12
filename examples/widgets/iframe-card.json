@@ -1,0 +1,8 @@
+{
+  "kind": "iframe-card",
+  "id": "iframe",
+  "title": "Embedded page",
+  "enabled": false,
+  "src": "about:blank",
+  "sandbox": "allow-scripts"
+}

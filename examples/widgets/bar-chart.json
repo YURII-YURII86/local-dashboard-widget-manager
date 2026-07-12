@@ -1,0 +1,9 @@
+{
+  "kind": "bar-chart",
+  "id": "storage-bars",
+  "title": "Storage usage",
+  "enabled": true,
+  "itemsPath": "data.storage.mounts",
+  "labelKey": "name",
+  "valueKey": "usedPct"
+}

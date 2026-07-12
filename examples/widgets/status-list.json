@@ -1,0 +1,8 @@
+{
+  "kind": "status-list",
+  "id": "system-status",
+  "title": "System status",
+  "enabled": true,
+  "itemsPath": "data.status.items",
+  "stateKey": "state"
+}

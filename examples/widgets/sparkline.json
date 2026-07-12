@@ -1,0 +1,9 @@
+{
+  "kind": "sparkline",
+  "id": "cpu-trend",
+  "title": "CPU trend",
+  "enabled": true,
+  "seriesPath": "data.system.cpuHistory",
+  "unit": "%",
+  "window": 30
+}

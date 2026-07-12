@@ -1,0 +1,9 @@
+{
+  "kind": "media-tile",
+  "id": "media",
+  "title": "Now playing",
+  "enabled": true,
+  "titlePath": "data.media.title",
+  "imagePath": "data.media.image",
+  "statusPath": "data.media.status"
+}

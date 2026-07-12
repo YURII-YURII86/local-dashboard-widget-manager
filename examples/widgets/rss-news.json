@@ -1,0 +1,8 @@
+{
+  "kind": "rss-news",
+  "id": "news",
+  "title": "News",
+  "enabled": true,
+  "itemsPath": "data.news.items",
+  "limit": 5
+}

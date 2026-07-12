@@ -1,0 +1,7 @@
+{
+  "kind": "network-status",
+  "id": "network",
+  "title": "Network",
+  "enabled": true,
+  "itemsPath": "data.network.interfaces"
+}

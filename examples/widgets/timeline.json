@@ -1,0 +1,9 @@
+{
+  "kind": "timeline",
+  "id": "timeline",
+  "title": "Timeline",
+  "enabled": true,
+  "itemsPath": "data.events",
+  "timeKey": "time",
+  "titleKey": "title"
+}

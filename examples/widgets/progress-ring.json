@@ -1,0 +1,9 @@
+{
+  "kind": "progress-ring",
+  "id": "disk-ring",
+  "title": "Disk",
+  "enabled": true,
+  "valuePath": "data.storage.usedPct",
+  "max": 100,
+  "unit": "%"
+}

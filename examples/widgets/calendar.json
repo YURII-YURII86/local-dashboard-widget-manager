@@ -1,0 +1,8 @@
+{
+  "kind": "calendar",
+  "id": "agenda",
+  "title": "Agenda",
+  "enabled": true,
+  "eventsPath": "data.calendar.events",
+  "days": 7
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "image-card",
+  "id": "image",
+  "title": "Image",
+  "enabled": true,
+  "src": "assets/example.png",
+  "alt": "Example image"
+}
